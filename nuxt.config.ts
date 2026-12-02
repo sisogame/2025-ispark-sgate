@@ -32,7 +32,7 @@ export default defineNuxtConfig({
   },
   ssr: false, // 클라이언트 전용 모드
   app: {
-    baseURL: "/ispark-sgate/", // GitHub 저장소 이름으로 변경하세요
+    baseURL: "/ispark-sgate-2025/", // GitHub 저장소 이름으로 변경하세요
     buildAssetsDir: "/assets/", // GitHub Pages에 최적화된 에셋 경로
     head: {
       viewport: 'width=1280, initial-scale=0.5, maximum-scale=3, user-scalable=yes',
