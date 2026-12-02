@@ -34,8 +34,8 @@ npm run dev
 - `npm run build`: Nuxt 빌드
 - `npm run generate`: 정적 파일 생성 (`.output/public`)
 - 기존 GitHub Actions는 `master` Push 시 정적 파일을 생성해 `gh-pages` 브랜치에 올리는 설정
-- 2026-12-02 최초 조회는 Pages 비활성으로 표시됐으나, 추가 확인에서 기존 `gh-pages` 커밋으로 생성된 공개 페이지 확인. 활성화 원인은 미확정
-- 공개 페이지는 현재 소스의 새 빌드가 아님. Pages 공개 여부는 별도 결정 필요
+- 2026-12-02 사용자 설정 변경 후 GitHub Pages 비활성 확인. 공개 웹 미리보기는 중단된 상태
+- 기존 `gh-pages` 브랜치의 파일과 이력은 보관. 화면 확인은 로컬에서 진행
 - 이번 이름 정리 커밋에는 `[skip ci]`를 넣어 자동 배포 실행 제외
 - `npm run deploy`는 기존 `dist` 폴더를 대상으로 함. 위 정적 생성 경로와 달라 배포 전 확인 필요
 
